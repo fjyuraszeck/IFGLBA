@@ -1,0 +1,14 @@
+The results, lower bound traces, and solver logs in this repository
+(results/, traces/, and logs/) are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Francisco Yuraszeck, Daniel Alejandro Rossit, Pamela P. Alvarez, and Andrés Bronfman
+
+You are free to share and adapt this material for any purpose, provided that
+you give appropriate credit, provide a link to the license, and indicate if
+changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The instances in instances/taillard/ were proposed by Taillard (1993) and are
+not covered by this license.

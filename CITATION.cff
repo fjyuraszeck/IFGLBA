@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the associated paper."
+title: "IFGLBA: data for 'An iterative feasibility-guided lower bound algorithm: Insights from the flow shop scheduling problem'"
+authors:
+  - family-names: Yuraszeck
+    given-names: Francisco
+  - family-names: Rossit
+    given-names: Daniel Alejandro
+  - family-names: Alvarez
+    given-names: Pamela P.
+  - family-names: Bronfman
+    given-names: Andrés
+repository-code: "https://github.com/fjyuraszeck/IFGLBA"
+license: CC-BY-4.0
+type: dataset
